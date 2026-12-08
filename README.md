@@ -15,7 +15,7 @@ In Code RL, a model writes code and every sample must be run against tests to ge
 
 This page is a summary. The code is in a private repository. **I'm happy to walk through it live.**
 
-Kid-friendly explainer: [The Speedy Homework Checker](https://claude.ai/artifact/46q8hmxKwZx4Js6Xi2yp8r)
+Kid-friendly explainer: [The Speedy Homework Checker](images/explainer.jpeg)
 
 ## Results
 

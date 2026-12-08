@@ -15,7 +15,7 @@
 
 本頁只是摘要，程式碼放在私人儲存庫。**歡迎約時間由我現場講解。**
 
-給小朋友看的說明：[The Speedy Homework Checker](https://claude.ai/artifact/46q8hmxKwZx4Js6Xi2yp8r)
+給小朋友看的說明：[The Speedy Homework Checker](images/explainer.jpeg)
 
 ## 結果
 
