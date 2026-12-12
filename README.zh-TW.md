@@ -11,7 +11,9 @@
 - **背壓：** 佇列超過設定大小時，伺服器立刻回覆 `busy`，而不是讓佇列（以及所有人的延遲）不斷變長。
 - **Trio TCP 伺服器與用戶端**，同一條連線上可同時處理多個請求。
 
-![即時儀表板：先是正常負載，再是 2 倍超載，多出的請求被拒絕，等待時間仍然很短](images/live-dashboard.gif)
+[![即時儀表板：先是正常負載，再是 2 倍超載，多出的請求被拒絕，等待時間仍然很短](images/live-dashboard.gif)](https://drive.google.com/file/d/1ECNVgyxZT0ykt5j-YNCaEQap3xUKNPer/view)
+
+**[▶ 觀看即時儀表板影片（0:13）](https://drive.google.com/file/d/1ECNVgyxZT0ykt5j-YNCaEQap3xUKNPer/view)**：先是正常負載，再是伺服器兩倍的負載；多出的請求立刻被拒絕，已接受的請求仍然很快完成。2026 年 12 月錄製。
 
 本頁只是摘要，程式碼放在私人儲存庫。**歡迎約時間由我現場講解。**
 

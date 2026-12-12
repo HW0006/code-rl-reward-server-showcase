@@ -11,7 +11,9 @@ In Code RL, a model writes code and every sample must be run against tests to ge
 - **Backpressure:** past a set queue size, the server answers `busy` right away instead of letting the queue (and everyone's latency) grow.
 - **Trio TCP server and client**, with many requests in flight on one connection.
 
-![Live dashboard: normal load, then a 2× overload where extra requests are turned away and waits stay low](images/live-dashboard.gif)
+[![Live dashboard: normal load, then a 2× overload where extra requests are turned away and waits stay low](images/live-dashboard.gif)](https://drive.google.com/file/d/1ECNVgyxZT0ykt5j-YNCaEQap3xUKNPer/view)
+
+**[▶ Watch the live dashboard video (0:13)](https://drive.google.com/file/d/1ECNVgyxZT0ykt5j-YNCaEQap3xUKNPer/view)**: normal load, then twice the server's capacity; extra requests are turned away right away and accepted ones still finish fast. Recorded December 2026.
 
 This page is a summary. The code is in a private repository. **I'm happy to walk through it live.**
 
